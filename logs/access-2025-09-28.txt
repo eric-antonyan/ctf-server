@@ -1,0 +1,120 @@
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connect error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+MongoDB connect error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+Unhandled error
+Unhandled error
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error Cannot set property query of #<IncomingMessage> which has only a getter
+Unhandled error Cannot set property query of #<IncomingMessage> which has only a getter
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+Unhandled error
+Unhandled error
+MongoDB connected
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Unhandled error
+Server listening on http://0.0.0.0:4000 (NODE_ENV=development)
+MongoDB connected
+Unhandled error
+Unhandled error
+Unhandled error

@@ -1,0 +1,116 @@
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T20:50:14.497Z"}
+{"err":"connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","level":"error","message":"MongoDB connect error","timestamp":"2025-09-27T20:50:44.478Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T20:57:10.357Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:57:22.145Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:57:25.724Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:57:33.342Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:57:39.931Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:57:40.031Z"}
+{"err":"connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","level":"error","message":"MongoDB connect error","timestamp":"2025-09-27T20:57:40.341Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T20:59:23.693Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T20:59:25.682Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:30.306Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:30.380Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:31.292Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:31.308Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:31.523Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T20:59:31.532Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:04:14.073Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:04:17.073Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:04:20.172Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:04:20.201Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:05:45.905Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:05:48.615Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:05:49.857Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:05:49.876Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:05:50.829Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:05:50.844Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:06:22.633Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:06:24.494Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:06:32.488Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:06:32.505Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:06:33.515Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:06:33.575Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:10:41.499Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:10:45.770Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:10:51.937Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:10:51.970Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:12:38.506Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:12:41.312Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:13:01.844Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:13:01.893Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:16:24.898Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:16:27.940Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:17:20.877Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:17:23.017Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:17:26.562Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:17:26.577Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:20:33.766Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:20:36.224Z"}
+{"level":"error","message":"Unhandled error Cannot set property query of #<IncomingMessage> which has only a getter","request":{"headers":{"accept":"text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hy;q=0.8","cache-control":"max-age=0","connection":"keep-alive","host":"127.0.0.1:4000","sec-ch-ua":"\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Linux\"","sec-fetch-dest":"document","sec-fetch-mode":"navigate","sec-fetch-site":"none","sec-fetch-user":"?1","upgrade-insecure-requests":"1","user-agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"},"method":"GET","path":"/api/csrf-token"},"stack":"TypeError: Cannot set property query of #<IncomingMessage> which has only a getter\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/express-mongo-sanitize/index.js:113:18\n    at Array.forEach (<anonymous>)\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/express-mongo-sanitize/index.js:110:44\n    at Layer.handleRequest (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:342:13)\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:297:9\n    at processParams (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:582:12)\n    at next (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:291:5)\n    at urlencodedParser (/home/rootarm/projects/ctf/safe-team-app/node_modules/body-parser/lib/types/urlencoded.js:68:7)\n    at Layer.handleRequest (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/lib/layer.js:152:17)","timestamp":"2025-09-27T21:20:39.204Z"}
+{"level":"error","message":"Unhandled error Cannot set property query of #<IncomingMessage> which has only a getter","request":{"headers":{"accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8","accept-encoding":"gzip, deflate, br, zstd","accept-language":"en-US,en;q=0.9,hy;q=0.8","connection":"keep-alive","host":"127.0.0.1:4000","sec-ch-ua":"\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"","sec-ch-ua-mobile":"?0","sec-ch-ua-platform":"\"Linux\"","sec-fetch-dest":"image","sec-fetch-mode":"no-cors","sec-fetch-site":"same-origin","user-agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"},"method":"GET","path":"/favicon.ico"},"stack":"TypeError: Cannot set property query of #<IncomingMessage> which has only a getter\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/express-mongo-sanitize/index.js:113:18\n    at Array.forEach (<anonymous>)\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/express-mongo-sanitize/index.js:110:44\n    at Layer.handleRequest (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:342:13)\n    at /home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:297:9\n    at processParams (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:582:12)\n    at next (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/index.js:291:5)\n    at urlencodedParser (/home/rootarm/projects/ctf/safe-team-app/node_modules/body-parser/lib/types/urlencoded.js:68:7)\n    at Layer.handleRequest (/home/rootarm/projects/ctf/safe-team-app/node_modules/router/lib/layer.js:152:17)","timestamp":"2025-09-27T21:20:39.217Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:23:45.003Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:23:47.328Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:23:49.492Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:23:49.529Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:24:11.650Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:24:13.644Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:24:42.789Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:24:44.809Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:24:54.701Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:24:56.685Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:25:07.754Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:25:09.328Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:25:09.386Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:25:10.168Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:32:02.209Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:34:04.324Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:34:06.447Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:35:40.547Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:35:47.611Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:35:57.817Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:35:57.831Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:18.190Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:19.688Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:19.909Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:20.026Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:20.184Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:20.345Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:21.192Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:21.766Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:36:22.360Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:37:47.111Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:37:50.020Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:37:54.210Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:37:54.264Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:39:02.034Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:39:04.125Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:39:04.246Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:39:04.264Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:40:49.583Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:40:52.359Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:40:52.578Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:40:52.601Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:43:31.870Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:43:34.050Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:34.235Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:34.250Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.267Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.281Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.475Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.488Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.690Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.700Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.850Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:36.864Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.029Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.055Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.188Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.201Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.358Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:43:37.368Z"}
+{"level":"info","message":"Server listening on http://0.0.0.0:4000 (NODE_ENV=development)","timestamp":"2025-09-27T21:45:15.611Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-09-27T21:45:17.677Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:45:35.421Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:45:35.522Z"}
+{"err":"Cannot set property query of #<IncomingMessage> which has only a getter","level":"error","message":"Unhandled error","timestamp":"2025-09-27T21:46:41.660Z"}
